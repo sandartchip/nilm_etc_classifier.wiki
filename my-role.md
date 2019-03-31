@@ -1,0 +1,1 @@
+나의 역할 : mongoDB를 통한 전력 데이터 DB 구축, ETC Classifier를 통한 전력 데이터 분석.
